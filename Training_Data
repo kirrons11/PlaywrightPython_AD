@@ -1,0 +1,955 @@
+			Playwright + Python
+
+Date :-- 7th Dec to 22nd Dec - 2026 - 12 days (half day)
+
+Time :-- 1PM to 5 PM :- 4 hrs. - 48 hrs. ( Basic->Intermediate->Advance)
+----------------------------------------------------------------------
+Name:- 
+Years of Exp:- QE
+Knowledge about tools and technology :- 
+---------------------------------------------------------------------------------
+Playwright Support Multiple :--Java , Python, C#, JS/TS
+
+Selenium :-- Java , Python, C#, JS, Ruby					
+---------------------------------------------------------------------------------
+Selenium - 2004 - 2024 - 
+
+Top 3 Tools - UI Automation
+
+1. Playwright :- 
+2. Selenium :--
+3. Cypress + JS/TS :
+4. WebDriverIO - JS/TS
+--------------------------------------------------------------------------------
+Selenium (Open Source)	- Google, 		Playwright (Open Source)
+
+MS :-- Playwright (MS Office)- User Friendly 
+-------------------------------------------------------------------------------
+Why playwright ? 
+
+
+Python :-- 5 line of code --> 10 line of code in Java
+
+pandas
+NumPy
+--------------------------------------------------------------------------------
+Playwright JS/TS :- use this as primary language 
+
+Playwright 		Lang.
+
+90-95%			5%(90% OOPS - 10%)
+---------------------------------------------------------------------------------
+Playwright + JS :-- 50 sec :- 
+
+Playwright + Python :- 60 sec + PyTest 
+
+Playwright + Java : 70 sec + TestNG
+---------------------------------------------------------------------------------
+Selenium					Playwright
+Maruti 800					BMW
+
+-----------------------------------------------------------------------------
+Car Driving School :--
+Focus on Driving		Car
+
+ABC	Wheel, Ste
+---------------------------------------------------------------------------------
+	JS		Java		Python		C#
+
+OOPS
+
+Class(Classroom)-- BB, Bench, Table, Chair, Student, Duster, chock:-- its blue print of objects, collection of objects and methods 
+Object
+Method/function :-- set of instruction to perform task
+Package :-- collection of class ( 
+---------------------------------------------------------------------------------
+
+if else condition - condition statement 
+
+for loop 
+
+operator :-- Arithmetic(+,-, , logical(and or not), comparison(==, ===
+
+-----------------------------------------------
+Inheritance :-- parent and child (
+
+En capsul ation :-- hiding inner level details from the user
+
+
+WebDriver driver = new ChromeDriver()
+WebDriver driver = new EdgeDriver()
+
+
+driver.quit()
+------------------------------------------------------------------------
+Variable Declaration
+
+Local Variable : Same Method -- Book Library
+
+Global Variable : Same Class-- Public Library
+
+Data Types :--
+
+name = "Dixit" : Char
+
+name = 10
+
+int name = "Dixit";
+
+
+package
+
+	class
+			main Method
+					
+
+
+print("10")
+--------------------------------------------------------------------------------
+JS			vs 		TS
+
+Does not follow Data types		
+
+
+name= "Dixit"				int name =10;
+name =10
+name = true
+
+kiran
+---------------------------------------------------------------------------------
+				Testing
+
+Manual				Automation			AI(Artificial) 
+
+
+Development 			Playwright 
+
+Mind - Testing 
+---------------------------------------------------------------------------------
+Library			Tools 
+Selenium WebDriver	UFT
+Playwright		Tosca
+RestAssured		Postman(JSON/CSV)/SoapUI/ JIRA
+Cypress
+--------------------------------------------------------------------------------
+Selenium + Java
+
+1. JDK - 
+2. IDE - Eclipse, InteliJ
+3. Selenium WebDriver - Web Application
+4. Browser Driver
+5. Maven
+6. TestNG/Junit
+7. RestAssured - Java based library - API Testing
+8. Appium - Mobile App Testing
+9. Apache POI
+----------------------------------------------------------------------
+Playwright  + JS/TS (Nodejs) + Python( Python) + C# (.NET) + Java(JDK)
+
+1. nodejs/python/jdk/.net
+2. IDE - Visual Studio Code / PyCharm / Intelij
+3. Playwright - > Only for JS/TS
+-----------------------------------------------------------------------
+Playwright using TS/JS :- 90% things are readymade
+Playwright using Python :-
+
+1. Playwright command -> mostly going to remain same
+2. library related to python ( OOPS), programming concept 
+3. python - > Reserve Keyword ->
+-------------------------------------------------------------------------
+
+import 
+
+public
+
+int
+
+extends - inheritance 
+
+Java
+
+//public void Login()
+
+{
+
+
+
+}
+
+python
+
+#def login
+
+	print("")
+
+-----------------------------------------------
+Selenium + Java
+
+1. Junit
+2. TestNG - Execution ( Annotation) and Assertions ( To verify expected with Actual Result)
+3. Jupiter
+-----------------------------------Playwright Setup-----------------------------------
+Playwright  + Python( Python) 
+1. Python- latest version -> 3 and above
+2. IDE - Visual Studio Code / PyCharm / Intelij - > Python 
+3. Playwright - pip install pytest-playwright  - Library
+4. playwright install -> browser driver 
+5. pip install pytest-html
+
+Selenium
+
+Playwright			Browser Driver 		Browser
+
+Cypreess
+-------------------------------------------------------------------
+Why Playwright ?
+
+1. Auto wait concept :
+2. Capture Screenshot : 15 line of code
+3. Capture Video  : 
+4. Trace Viewer - Network log :-- 
+5. parallel Execution ->  TestNG or Selenium Grid
+6. Cross Browser Testing :-- 30 line of code 
+7. codegen - it will help you to record the script
+8. playwright inspector :--  
+9. API Testing 
+10. Network log :-- trace
+------------------------------------------------------------------
+Selenium - UI Automation
+
+Selenium setup on Windows
+Selenium setup on Mac
+
+
+API Automation :- RestAssured - Java 
+
+
+http://secure.smartbearsoftware.com/samples/TestComplete11/WebOrders/Login.aspx?ReturnUrl=%2fsamples%2fTestComplete11%2fWebOrders%2fDefault.aspx
+
+
+write a code 
+
+playwright codegen http://secure.smartbearsoftware.com/samples/TestComplete11/WebOrders/Login.aspx?ReturnUrl=%2fsamples%2fTestComplete11%2fWebOrders%2fDefault.aspx
+
+------------------------------------------------------
+Headless :-- during execution
+
+1.10% faster than headed mode
+2. execution will continue in background 
+
+--------------------------------------------------------
+Headed browser
+
+Playwright Support :-- 
+
+Chrome
+Firefox
+Edge
+
+Mac
+safari -> WebKit
+
+-----------------------------------------------------------
+Playwright and pytest commands :- 95% 
+Python :- 5% 
+
+-----------------------------Automation Guidelines- 100% -------------------------------------
+50% - Depends on this
+1. Application knowledge -> execute test cases, or take KT
+2. Object Identification -> xpath(Performance issues), id, name, classname, tagname,  : Playwright Inspector 
+
+50% - 100%
+
+3. Playwright - 90%
+4. OOPS - programming concept : 7%
+5. Programming Logic  - AI : 2%
+6. Programming Lang. : 1%
+
+Java - 
+
+public void Login()
+{
+
+}
+
+python
+
+def Login
+
+JS
+
+function login()
+{
+
+}
+-----------------------------------------
+Any Application :--  deal with 2 stuff
+
+1. 10 to 15 objects or control -> text box, button, links, checkbox, dropdown, radio button, mouse hover
+2. CRUD
+	UI		DB		API Method/Verbs
+C	Create				POST
+R	Read				GET
+U	Update				PUT/PATCH
+D	Delete				DELETE
+---------------------------------------------------------------------------------------------------
+
+Automation for UI -  using any automation tools
+
+Browser			Object Identification				Action
+
+driver.			findelement(by.id("")).				sendKeys("Tester")
+
+page.			get_by_role("textbox", name="Username:").	fill("Tester")
+
+----------------------------------------------------------------------------------------------------
+OrangeHRM Login
+
+1. Open the URL in browser
+2. Enter the Username
+3. Enter the password
+4. Click on Login button
+
+Exp Result:--Dashboard should display 
+----------------------------------------------------
+Playwright having 2 types of default time
+
+1. 30 sec.. for each line
+2. 5 sec - expect
+------------------------------------------------
+xpath :-- 1% 
+
+XML Path :-- parent and child, siblings
+	/ : Absolute
+xpath = // : Relative
+
+= //tagname[@attribute name =' attribute value']
+
+//input[@id='ctl00_MainContent_password']
+
+//h2[text()='List of All Orders']
+
+//h2[normalize-space()='List of All Orders']
+------------------------------------------------------------
+Pytest --> Execution
+
+pytest.ini file  -> configuration file
+
+parallel execution :-- pytest-xdist -> 
+
+html reporing :-- pytest-html
+
+-----------------------------------------------------------
+
+page.get_by_role("combobox", name="Product:*")
+
+
+http://secure.smartbearsoftware.com/samples/TestComplete11/WebOrders/Process.aspx
+
+http://secure.smartbearsoftware.com/samples/TestComplete11/WebOrders/Default.aspx
+
+------------------------------------------------------
+What we can't automate ?
+
+1. QR codes
+2. OTP
+3. Captcha :- You shouldn't automate :--  
+4. Video is paused:-- Youtube 
+--------------------------------------------
+1. if you are unable to identify the objects 
+2. if you are not aware about expected result 
+
+----------------------------------
+Random name :-- Meghafdsfgsdufb
+
+Have list of users in Excel file
+
+Megha
+Dixit
+Anshu
+Bharti
+Ankur
+-----------------------------------
+Delete before creating:
+
+Python :-- faker library 
+
+Random function in 
+
+------------------------
+pytest.in :-- its config file -- where we set the default guideliens, for entire project
+
+CRUD
+
+C:- Create : Done
+R : Read :- Done
+U : Update:--Done
+D : Delete :- 
+
+
+---------------------------------------------
+Data Types
+
+int x = 50
+float x = 60.5
+String x = "Hello World"
+x = ["geeks", "for", "geeks"]
+x = ("geeks", "for", "geeks")
+---------------------------------------------
+
+Class
+Method -> Function
+
+Constructor :-- as soon as you call the class , constructor will get called 
+
+Anshu and  :-- Only Inviting Anshu
+
+Anshu and Family :-- Constructor ->
+
+Class Student {
+
+	public Student()
+		{
+		
+		}
+
+}
+
+
+self
+
+this 
+------------------------------------------
+The list of keywords are: 
+['False', 'None', 'True', 'and', 'as', 'assert', 'async', 'await', 'break', 'class', 'continue', 'def', 'del', 'elif', 'else', 'except', 'finally', 'for', 'from', 'global', 'if', 'import', 'in', 'is', 'lambda', 'nonlocal', 'not', 'or', 'pass', 'raise', 'return', 'try', 'while', 'with', 'yield']
+
+--------------------------------------------
+conditional statement  :-- >
+
+if else - Pass or fail :- 2 condition
+
+if elif( else)	else ->:- 2 pass or fail - more than 2 condition
+
+Switch case -> 
+
+---------------------------------------------
+Loops in Python :
+
+some statement -- multiple times
+
+list of value and you wanted to go through them all
+
+-----------------------------------------------
+
+This tells Python ,How should I read the characters?,Computers store text as bytes.
+
+faker
+
+fake data
+
+mock data
+
+-------------------faker is a library of python--------------------
+What is faker
+why do we use
+what is the benefit
+---------------------------------------
+	Update Order:
+
+Pre-condition :-- Order exiting :--
+
+
+//td[text()='Megha546456']//following-sibling::td[11] 
+
+//td[text()='Megha546456']//following-sibling::td/input[@type='image']
+
+
+
+post-condition
+
+//td[text()='Mark Smith']//preceding-sibling::td/input[@type='checkbox']
+
+flaky test 
+
+---------------------------------------------------------------------------------
+MyNotes : CRUD
+
+test_notes_login.py :-- exp result - logout
+
+test_AddNote_VerifyNotes.py :-- Create Unique Title and Verify
+
+test_UpdateNote_VerifyNotes.py :--Update the description and verify it got updated
+
+test_DeleteNote_VerifyNotes.py :--Verify user got deleted
+
+test_notes_login.py - conftest.py and then call into other script or .py file 
+
+---------------------------------------------------------------------------------
+
+Why xpath : if you are unable to identify any objects using normal locators :-- 1%
+
+page.getByRole() to locate by explicit and implicit accessibility attributes.
+page.getByText() to locate by text content.
+page.getByLabel() to locate a form control by associated label's text.
+page.getByPlaceholder() to locate an input by placeholder.
+page.getByAltText() to locate an element, usually image, by its text alternative.
+page.getByTitle() to locate an element by its title attribute.
+page.getByTestId() to locate an element based on its data-testid attribute (othe
+
+Abhinay Dixit( 
+
+P V Narshima Rao
+
+//h2[normalize-space()='List of All Orders']
+
+
+//div[text()='{ExpUserName}']//following-sibling::div/div/button[@data-testid='note-delete']
+----------------------------------------------------------------------------------------------
+ # Go to login page
+    page.goto("http://secure.smartbearsoftware.com/samples/TestComplete11/WebOrders/Login.aspx")
+
+    # Login
+    page.get_by_label("Username:").fill("Tester")
+    page.get_by_label("Password:").fill("test")
+    page.get_by_role("button", name="Login").click()
+
+    # Verify login successful
+    expect(page).to_have_url("http://secure.smartbearsoftware.com/samples/TestComplete11/WebOrders/default.aspx")
+
+------------------------------------------------------------------------------------------------
+POM :-- 
+
+common function :--  Book Library :-  Re-usability 
+
+Go for Seperate method or function
+
+
+def test_login
+
+def test_createOrder
+
+def test_Delete_Order
+
+def test_logout
+--------------------------------------
+what is default time in playwright :-- 30 sec
+
+Playwright arch. design :-- each function/method will run individual and no one will share the info with other method 
+
+whenever you run any script / script having multiple function -> for each function / methods - it will launch browser -> Perform the task inside the function and finally close the browser
+-------------------------------------------------
+Pytest - python test library which is integrated along with Playwright 
+
+1. pytest.ini file -> project related configuration at one location 
+2. @pytest.fixture
+
+playwright fixture :--
+page :-- i am individual - > 
+
+browser :-share the info with others. 
+request :-- api testing -> 
+---------------------------------------
+
+WebDriver driver = new ChromeDriver();
+
+driver.quit()
+
+page 
+
+ 
+------------------------------------------------
+conftest.py :-- reusable script
+
+1. duplication of code avoided
+2. script maintenance become easy:--
+------------------------------------------------
+
+Debugging :--  IDE ( Eclipse, VS Code, Intelij)
+
+pause command - > halt your execution at particular line
+
+-----------------------------------------------------------------------------------------------
+Parametrization :-- it is also called Data driven testing. in this approach we change hard coded data with data coming from other source.
+
+this approach we use for 2 major purpose
+
+1. To test or validate data using application
+49 combination
+
+2. To test/validate application functionality with different set of data
+
+Login page :- Single Script
+uname		password		ExpRes
+Tester		test			List of All Orders
+Tester1		test			Invalid Login or Password.
+Tester		test1			Invalid Login or Password.
+		test			Invalid Login or Password.
+Tester					Invalid Login or Password.
+
+5 TCs will be covered by 1 single script
+Create Order ->
+15 test cases with single script - with help of parametrization
+
+------------------------------------------------------------------------------------------
+Data Source :
+
+1. JSON(JavaScript Object Notation) file ->  light weight and inbuilt support from nodejs , response will be fast
+2. CSV file -> comma separated value Tester,test - 2nd Light weight file
+3. Excel file :-> npm i xlsx  (this will help us to convert any excel file to JSON file)
+4. DB :- >- nodejs library for your DB type
+5. Script file ->
+----------------------------------------------------------------------------------------------
+ 
+C:\Training_Scripts\Playwright_Python\TestData\WebOrder_Login.json
+
+
+notes :
+
+1. test_notes_login_data_from_Json.py  - 5 valid data
+2. test_notes_login_all_Scenario_json.py -
+
+------------------------------------------------------
+
+10 to 15 controls :-- 
+
+special control :-- 
+
+Mouse Hover
+--------------------------------Framework ---------------------------------
+Framework -  Frame + work - frame your work in such a way that 
+
+1. Easy to access
+2. Easy to keep
+3. Easy to Modify 
+4. Easy to Maintain
+---------------------------------------------------------------------------
+Library :-- 
+	book library -> Borrow
+			access of multiple books
+			arrangement -> self explanatory 
+			
+	book shop -> Purchase
+		     kept in the shop ( Show owner)
+----------------------------------------------------------------------------
+
+Home :-- 2BHK - Bedroom, Kitchen, Hall, Pooja Room, Washroom, Utility room, Balcony 
+
+Glass , Spoon :-- 
+
+Bucket :-- 
+
+Flowers :-- 
+
+TV :-- Hall
+Cloths/pillow - BedRoom
+key holder - 
+Study Table
+Remote :-- 
+Kitchen:-- 
+
+Bedroom :-  Glass 
+-------------------------------------------------------------------------------
+				BDD
+
+Agile :-- Scrum - 2 weeks 
+
+PO :- BA 
+SM :- Middle man - >
+Team- Dev, QA, Arch. DevOps
+
+Demo :-- 
+
+BDD - Cucumber( Green)- Success  -> Gherkins was suppose to be done by PO - QA 
+
+Feature
+
+	Scenario
+
+		Steps 
+
+TDD
+BDD :-- 
+
+Acceptance Criteria :-- 
+
+Feature:-- 
+----------------------------------------------------------------------------------
+POM :-- Page Object Model (Design Pattern) - Originated from Java - Framework 
+
+Hybrid :-- POM + DD + BDD (Agile and Scrum) Example 
+
+Why POM :-- 
+
+-----------------------------------------------------------------------------
+once you develop one page class :-- 
+
+Rest all page class follow the same pattern
+
+constructor :-- 
+
+	self - this
+
+	super
+
+-------------------------------
+pim page ---- browser reference of this page should carry forward to 
+
+super keyword 
+
+inheritance 
+
+Add employee page
+
+--------------------------------------------------------------
+pytest.ini
+
+Conftest.py :-- login, read path -> 
+
+
+Login page test script automation;
+
+1. Login Page
+2. Dashboard Page
+
+----------------------------
+Read JSON file
+
+GitHub/git :--SCM - Source Code Management :-- 
+
+Push our code to Repository  :- push and pull.. commit(Add) :-- 
+
+-----------------------------------------------------------------
+GitHub co-pilot :--  AI Coding Agent 
+
+Agent :-- House Agent :-- 
+
+AI Agent 
+
+-----------------------------
+copilot :-- Air line - Pilot() and Co-pilot(
+
+Sr Eng. Junior Eng.
+------------------------------------------------------------
+AI :-- High Impact on Dev Task -> 
+
+1. Natural Intelligence
+2. 
+
+LLM :-- Brain ( Large Language Model)
+
+Agent : ChatGPT, Co-pilot, 
+
+--------------------------------------------------------------
+Automation ( Application, Tools, Language and many more) + AI Agent ( consuming ) 
+
+copilot :-- AI Coding agent, which can help me to write code 
+
+Playwright MCP Agent  :--Model Context Protocol 
+
+Playwright + Copilot :-- 
+
+Prompt Engineering :-- inputs given to AI 
+
+AI is like a small child ->  
+
+1. Get me a water ?
+2. Get me a drinking water :-- 
+--------------------------------------------
+Playwright + Co-pilot :-- 
+
+Playwright + Co-pilot + Playwright MCP(Middle man who will intract with browser and perform the action, as per the prompt  :--
+--------------------------------------------------------------
+				API : 3 way of testing
+
+Manual			Automation			AI
+			postman(Tool)
+			Bruno(Tool)
+			RestAssured(Java) (Library)
+			Playwright _
+
+
+Knowledge :-- Study
+
+Manual Testing of API
+
+Automation using some tools :-
+---------------------------------------------------------------
+ API :-- Application Programming Interface
+
+
+frontend					Backend (DB ) App Server, WebServer
+client						Server
+consumer		API			provider
+request			middle man		response
+
+
+Kanika			uber			Abhishek 
+			Zomato
+			blinkit
+----------------------------------------------------------------------------
+Testing Pyramid
+
+Testing level						Testing types :
+					
+Unit Testing/module/component/program :- done by Dev team :-- logic part  : Playwright 
+Integration Testing :-- API Testing 	: Playwright
+System Testing- Playwright, Selenium - GUI Testing  : Playwright
+UAT :-- Customer :-- Manual (  : Playwright for UAT)
+
+-----------------------------------------------------------------------------
+Why we should opt for API rather than UI Testing:
+
+Testing approach should be divided 80%(API) - 20 %(UI) - 
+
+Why API Testing:-- Advantage
+
+1.  API Testing takes 10 times lesser than UI :--20 sec to execute - 2 sec in API's
+2. API Testing is consider as early testing life cycle -> Elimination the defects rather than finding the defects
+3. API script is 50% lesser than UI :-- 10 lines of code -- API 5 lines of code
+4. in API testing, no concept of Browser, locator , codegen, flakytest, no concept screenshot, videos
+5. API does not require , complete application to be ready 
+
+What is the basic difference between UI and API
+
+1. UI has screen and API does not have screen 
+
+What can't be achieved using API, 
+
+1. Look and feel testing:--
+---------------------------------------------------------------------------------
+CRUD
+
+UI		DB			API Methods or Verbs
+
+Create					POST (Data)
+Read					GET
+Update					PUT/PATCH (Data)
+Delete					DELETE
+
+-----------------------------------------------------------
+
+API Status code:
+
+2XX : 200-299 :-- Success 
+3XX : 300-399 :-- re-direction (Backend)
+4XX : 400-499 :-- client error -> your mistake
+5XX : 500-599 :-- Server error -> down - IRCTC (Tatkal Booking)
+
+-------------------------------------------------------------
+API - 2 different acrh
+
+1. Monolithic Arch. :-- SOAP / WSDL file - Stand alone shop:--
+2. Restful Arch- Microservices Arch -> small small services - Mall 
+
+SBI services will be down from 10 to 4 PM for maintenance 
+
+SBI Fund transfer services will be down for 2 hrs.
+----------------------------------------------------------------
+Payload
+body
+parameter:-- 
+
+--------------------------------------------------------------
+protocol	Domain/IP/Host name / Mall
+http://		secure.smartbearsoftware.com		/samples/TestComplete11/WebOrders/Default.aspx
+
+http://		secure.smartbearsoftware.com		/samples/TestComplete11/WebOrders/Process.aspx
+
+http://		secure.smartbearsoftware.com		/samples/TestComplete11/WebOrders/Products.aspx
+---------------------------------------------------------------------------------------------------------
+Authentication:-- UI -- username / password 
+
+Authorization:-- OTP :-- Details, retina, 5 fingers :-- OTP ( 30 sec and 15 min) Incometax
+
+Passport, Airport(DigiYatra), Bank, Land Resigrattion 
+
+---------------------------------------------------------------------------------------------------------
+curl -X 'POST' \
+  'https://practice.expandtesting.com/notes/api/users/login' \
+  -H 'accept: application/json' \
+  -H 'Content-Type: application/x-www-form-urlencoded' \
+  -d 'email=testing%40abc.com&password=pass1234'
+		    
+	
+-h :-- headers			: We send Headers only 
+-d :-- data, body, payload
+-----------------------------------------------------------------
+
+{
+  "success": true,
+  "status": 200,
+  "message": "Login successful",
+  "data": 
+{
+    "id": "68b0018b6f7da0028a4b2976",
+    "name": "Dixit",
+    "email": "testing@abc.com",
+    "token": "e43fcc746cea4aff84761619070f7f1782076e78605548f1aced5a8eb00807cf"
+  }
+}
+
+----------------------------------------------
+
+curl -X 'POST' \
+  'https://practice.expandtesting.com/notes/api/notes' \
+  -H 'accept: application/json' \
+  -H 'x-auth-token: e43fcc746cea4aff84761619070f7f1782076e78605548f1aced5a8eb00807cf' \
+  -H 'Content-Type: application/x-www-form-urlencoded' \
+  -d 'title=Selenium&description=Done%20via%20API&category=Work'
+
+
+Response
+
+{
+  "success": true,
+  "status": 200,
+  "message": "Note successfully created",
+  "data": {
+    "id": "6b28ee5c08077e026743c4d6",
+    "title": "Selenium",
+    "description": "Done via API",
+    "category": "Work",
+    "completed": false,
+    "created_at": "2026-12-21T09:16:12.612Z",
+    "updated_at": "2026-12-21T09:16:12.612Z",
+    "user_id": "68b0018b6f7da0028a4b2976"
+  }
+}
+
+---------------------------------------
+Delete Notes
+
+Pre-condition : 1. token
+		2. notes id - Create Notes -> id 
+
+---------------------------------------------------
+
+curl -X 'DELETE' \
+  'https://practice.expandtesting.com/notes/api/notes/6b28ec3708077e026743c44f' \
+  -H 'accept: application/json' \
+  -H 'x-auth-token: 803ac3d397e54161ac46d85a7d0248f72e19d00385ef46be850a6176b02f2c3c'
+
+
+Fixture :
+
+1. page :- independent ( individual)
+2. browser :-- sharing 
+3. context :-- 
+4. request
+
+---------------------------------------------------------
+common function :- 
+
+conftest
+
+
+pip install python-dotenv :- it will help you to read data from .env file
+
+------------------------------------------
+Merge both in single script
+Login with Same Account :
+
+1. Create Notes via API :--
+
+2. Delete Notes via UI
+
